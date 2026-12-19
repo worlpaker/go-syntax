@@ -48157,3 +48157,1635 @@
 >}
 #^ source.go punctuation.definition.end.bracket.curly.go
 >
+>// v0.8.9
+#^^ source.go comment.line.double-slash.go punctuation.definition.comment.go
+#  ^^^^^^^ source.go comment.line.double-slash.go
+>func Bar317() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	type Foo[K comparable, V any] struct{}
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^ source.go entity.name.type.go
+#         ^ source.go punctuation.definition.begin.bracket.square.go
+#          ^ source.go variable.parameter.go
+#           ^ source.go
+#            ^^^^^^^^^^ source.go entity.name.type.comparable.go
+#                      ^ source.go punctuation.other.comma.go
+#                       ^ source.go
+#                        ^ source.go variable.parameter.go
+#                         ^ source.go
+#                          ^^^ source.go entity.name.type.any.go
+#                             ^ source.go punctuation.definition.end.bracket.square.go
+#                              ^ source.go
+#                               ^^^^^^ source.go keyword.struct.go
+#                                     ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                      ^ source.go punctuation.definition.end.bracket.curly.go
+>	type Baz struct{}
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^ source.go entity.name.type.go
+#         ^ source.go
+#          ^^^^^^ source.go keyword.struct.go
+#                ^ source.go punctuation.definition.begin.bracket.curly.go
+#                 ^ source.go punctuation.definition.end.bracket.curly.go
+>	var a map[string]chan<- Foo[int, string]
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^^ source.go keyword.operator.channel.go
+#                        ^ source.go
+#                         ^^^ source.go entity.name.type.go
+#                            ^ source.go punctuation.definition.begin.bracket.square.go
+#                             ^^^ source.go storage.type.numeric.go
+#                                ^ source.go punctuation.other.comma.go
+#                                 ^ source.go
+#                                  ^^^^^^ source.go storage.type.string.go
+#                                        ^ source.go punctuation.definition.end.bracket.square.go
+>	var b map[string]*Baz
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^ source.go keyword.operator.address.go
+#                   ^^^ source.go entity.name.type.go
+>	var c map[string]chan<- *chan int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^^ source.go keyword.operator.channel.go
+#                        ^ source.go
+#                         ^ source.go keyword.operator.address.go
+#                          ^^^^ source.go keyword.channel.go
+#                              ^ source.go
+#                               ^^^ source.go storage.type.numeric.go
+>	var d map[string]chan<- []chan int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^^ source.go keyword.operator.channel.go
+#                        ^ source.go
+#                         ^ source.go punctuation.definition.begin.bracket.square.go
+#                          ^ source.go punctuation.definition.end.bracket.square.go
+#                           ^^^^ source.go keyword.channel.go
+#                               ^ source.go
+#                                ^^^ source.go storage.type.numeric.go
+>	var e map[string]chan<- []*chan int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^^ source.go keyword.operator.channel.go
+#                        ^ source.go
+#                         ^ source.go punctuation.definition.begin.bracket.square.go
+#                          ^ source.go punctuation.definition.end.bracket.square.go
+#                           ^ source.go keyword.operator.address.go
+#                            ^^^^ source.go keyword.channel.go
+#                                ^ source.go
+#                                 ^^^ source.go storage.type.numeric.go
+>	var f map[string]<-chan int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^ source.go keyword.operator.channel.go
+#                    ^^^^ source.go keyword.channel.go
+#                        ^ source.go
+#                         ^^^ source.go storage.type.numeric.go
+>	var g map[string]*<-chan int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^ source.go keyword.operator.address.go
+#                   ^^ source.go keyword.operator.channel.go
+#                     ^^^^ source.go keyword.channel.go
+#                         ^ source.go
+#                          ^^^ source.go storage.type.numeric.go
+>
+>	_, _, _, _, _, _, _ = a, b, c, d, e, f, g
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go punctuation.other.comma.go
+#      ^ source.go
+#       ^ source.go variable.other.assignment.go
+#        ^ source.go punctuation.other.comma.go
+#         ^ source.go
+#          ^ source.go variable.other.assignment.go
+#           ^ source.go punctuation.other.comma.go
+#            ^ source.go
+#             ^ source.go variable.other.assignment.go
+#              ^ source.go punctuation.other.comma.go
+#               ^ source.go
+#                ^ source.go variable.other.assignment.go
+#                 ^ source.go punctuation.other.comma.go
+#                  ^ source.go
+#                   ^ source.go variable.other.assignment.go
+#                    ^ source.go
+#                     ^ source.go keyword.operator.assignment.go
+#                      ^ source.go
+#                       ^ source.go variable.other.go
+#                        ^ source.go punctuation.other.comma.go
+#                         ^ source.go
+#                          ^ source.go variable.other.go
+#                           ^ source.go punctuation.other.comma.go
+#                            ^ source.go
+#                             ^ source.go variable.other.go
+#                              ^ source.go punctuation.other.comma.go
+#                               ^ source.go
+#                                ^ source.go variable.other.go
+#                                 ^ source.go punctuation.other.comma.go
+#                                  ^ source.go
+#                                   ^ source.go variable.other.go
+#                                    ^ source.go punctuation.other.comma.go
+#                                     ^ source.go
+#                                      ^ source.go variable.other.go
+#                                       ^ source.go punctuation.other.comma.go
+#                                        ^ source.go
+#                                         ^ source.go variable.other.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>type Box317[T any] struct{ v T }
+#^^^^ source.go keyword.type.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.type.go
+#           ^ source.go punctuation.definition.begin.bracket.square.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^ source.go entity.name.type.any.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^ source.go
+#                   ^^^^^^ source.go keyword.struct.go
+#                         ^ source.go punctuation.definition.begin.bracket.curly.go
+#                          ^ source.go
+#                           ^ source.go variable.other.property.go
+#                            ^ source.go
+#                             ^ source.go entity.name.type.go
+#                              ^ source.go
+#                               ^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func (b *Box317[T]) Get317(a, c int) chan<- T { return nil }
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^ source.go punctuation.definition.begin.bracket.round.go
+#      ^^ source.go variable.parameter.go
+#        ^ source.go keyword.operator.address.go
+#         ^^^^^^ source.go entity.name.type.go
+#               ^ source.go punctuation.definition.begin.bracket.square.go
+#                ^ source.go entity.name.type.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^ source.go punctuation.definition.end.bracket.round.go
+#                   ^ source.go
+#                    ^^^^^^ source.go entity.name.function.go
+#                          ^ source.go punctuation.definition.begin.bracket.round.go
+#                           ^ source.go variable.parameter.go
+#                            ^ source.go punctuation.other.comma.go
+#                             ^ source.go
+#                              ^ source.go variable.parameter.go
+#                               ^ source.go
+#                                ^^^ source.go storage.type.numeric.go
+#                                   ^ source.go punctuation.definition.end.bracket.round.go
+#                                    ^ source.go
+#                                     ^^^^ source.go keyword.channel.go
+#                                         ^^ source.go keyword.operator.channel.go
+#                                           ^ source.go
+#                                            ^ source.go entity.name.type.go
+#                                             ^ source.go
+#                                              ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                               ^ source.go
+#                                                ^^^^^^ source.go keyword.control.go
+#                                                      ^ source.go
+#                                                       ^^^ source.go constant.language.null.go
+#                                                          ^ source.go
+#                                                           ^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Multi317(
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^^^ source.go entity.name.function.go
+#             ^ source.go punctuation.definition.begin.bracket.round.go
+>	a int,
+#^ source.go
+# ^ source.go variable.parameter.go
+#  ^ source.go
+#   ^^^ source.go storage.type.numeric.go
+#      ^ source.go punctuation.other.comma.go
+>	b string,
+#^ source.go
+# ^ source.go variable.parameter.go
+#  ^ source.go
+#   ^^^^^^ source.go storage.type.string.go
+#         ^ source.go punctuation.other.comma.go
+>) <-chan int {
+#^ source.go punctuation.definition.end.bracket.round.go
+# ^ source.go
+#  ^^ source.go keyword.operator.channel.go
+#    ^^^^ source.go keyword.channel.go
+#        ^ source.go
+#         ^^^ source.go storage.type.numeric.go
+#            ^ source.go
+#             ^ source.go punctuation.definition.begin.bracket.curly.go
+>	return nil
+#^ source.go
+# ^^^^^^ source.go keyword.control.go
+#       ^ source.go
+#        ^^^ source.go constant.language.null.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar318(foo string) FooX
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^^^ source.go variable.parameter.go
+#               ^ source.go
+#                ^^^^^^ source.go storage.type.string.go
+#                      ^ source.go punctuation.definition.end.bracket.round.go
+#                       ^ source.go
+#                        ^^^^ source.go entity.name.type.go
+>func Bar319(foo string) <-chan FooX
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^^^ source.go variable.parameter.go
+#               ^ source.go
+#                ^^^^^^ source.go storage.type.string.go
+#                      ^ source.go punctuation.definition.end.bracket.round.go
+#                       ^ source.go
+#                        ^^ source.go keyword.operator.channel.go
+#                          ^^^^ source.go keyword.channel.go
+#                              ^ source.go
+#                               ^^^^ source.go entity.name.type.go
+>func Bar320(foo string) chan<- FooX      // comment
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^^^ source.go variable.parameter.go
+#               ^ source.go
+#                ^^^^^^ source.go storage.type.string.go
+#                      ^ source.go punctuation.definition.end.bracket.round.go
+#                       ^ source.go
+#                        ^^^^ source.go keyword.channel.go
+#                            ^^ source.go keyword.operator.channel.go
+#                              ^ source.go
+#                               ^^^^ source.go entity.name.type.go
+#                                   ^^^^^^ source.go
+#                                         ^^ source.go comment.line.double-slash.go punctuation.definition.comment.go
+#                                           ^^^^^^^^ source.go comment.line.double-slash.go
+>func Bar321(foo string) *context.Context /* comment */
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^^^ source.go variable.parameter.go
+#               ^ source.go
+#                ^^^^^^ source.go storage.type.string.go
+#                      ^ source.go punctuation.definition.end.bracket.round.go
+#                       ^ source.go
+#                        ^ source.go keyword.operator.address.go
+#                         ^^^^^^^ source.go entity.name.type.go
+#                                ^ source.go punctuation.other.period.go
+#                                 ^^^^^^^ source.go entity.name.type.go
+#                                        ^ source.go
+#                                         ^^ source.go comment.block.go punctuation.definition.comment.go
+#                                           ^^^^^^^^^ source.go comment.block.go
+#                                                    ^^ source.go comment.block.go punctuation.definition.comment.go
+>
+>type Pair317[K comparable, V any] struct{}
+#^^^^ source.go keyword.type.go
+#    ^ source.go
+#     ^^^^^^^ source.go entity.name.type.go
+#            ^ source.go punctuation.definition.begin.bracket.square.go
+#             ^ source.go variable.parameter.go
+#              ^ source.go
+#               ^^^^^^^^^^ source.go entity.name.type.comparable.go
+#                         ^ source.go punctuation.other.comma.go
+#                          ^ source.go
+#                           ^ source.go variable.parameter.go
+#                            ^ source.go
+#                             ^^^ source.go entity.name.type.any.go
+#                                ^ source.go punctuation.definition.end.bracket.square.go
+#                                 ^ source.go
+#                                  ^^^^^^ source.go keyword.struct.go
+#                                        ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                         ^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar322(a, b int, c <-chan string, d func(x int) chan<- int, e *Pair317[int, string]) {}
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go punctuation.other.comma.go
+#              ^ source.go
+#               ^ source.go variable.parameter.go
+#                ^ source.go
+#                 ^^^ source.go storage.type.numeric.go
+#                    ^ source.go punctuation.other.comma.go
+#                     ^ source.go
+#                      ^ source.go variable.parameter.go
+#                       ^ source.go
+#                        ^^ source.go keyword.operator.channel.go
+#                          ^^^^ source.go keyword.channel.go
+#                              ^ source.go
+#                               ^^^^^^ source.go storage.type.string.go
+#                                     ^ source.go punctuation.other.comma.go
+#                                      ^ source.go
+#                                       ^ source.go variable.parameter.go
+#                                        ^ source.go
+#                                         ^^^^ source.go keyword.function.go
+#                                             ^ source.go punctuation.definition.begin.bracket.round.go
+#                                              ^ source.go variable.parameter.go
+#                                               ^ source.go
+#                                                ^^^ source.go storage.type.numeric.go
+#                                                   ^ source.go punctuation.definition.end.bracket.round.go
+#                                                    ^ source.go
+#                                                     ^^^^ source.go keyword.channel.go
+#                                                         ^^ source.go keyword.operator.channel.go
+#                                                           ^ source.go
+#                                                            ^^^ source.go storage.type.numeric.go
+#                                                               ^ source.go punctuation.other.comma.go
+#                                                                ^ source.go
+#                                                                 ^ source.go variable.parameter.go
+#                                                                  ^ source.go
+#                                                                   ^ source.go keyword.operator.address.go
+#                                                                    ^^^^^^^ source.go entity.name.type.go
+#                                                                           ^ source.go punctuation.definition.begin.bracket.square.go
+#                                                                            ^^^ source.go storage.type.numeric.go
+#                                                                               ^ source.go punctuation.other.comma.go
+#                                                                                ^ source.go
+#                                                                                 ^^^^^^ source.go storage.type.string.go
+#                                                                                       ^ source.go punctuation.definition.end.bracket.square.go
+#                                                                                        ^ source.go punctuation.definition.end.bracket.round.go
+#                                                                                         ^ source.go
+#                                                                                          ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                                                                           ^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar323(s struct{ x int }, i interface{ M() }, m map[string][]int, f func()) {}
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^^^^ source.go keyword.struct.go
+#                    ^ source.go punctuation.definition.begin.bracket.curly.go
+#                     ^ source.go
+#                      ^ source.go variable.other.property.go
+#                       ^ source.go
+#                        ^^^ source.go storage.type.numeric.go
+#                           ^ source.go
+#                            ^ source.go punctuation.definition.end.bracket.curly.go
+#                             ^ source.go punctuation.other.comma.go
+#                              ^ source.go
+#                               ^ source.go variable.parameter.go
+#                                ^ source.go
+#                                 ^^^^^^^^^ source.go keyword.interface.go
+#                                          ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                           ^ source.go
+#                                            ^ source.go entity.name.function.support.go
+#                                             ^ source.go punctuation.definition.begin.bracket.round.go
+#                                              ^ source.go punctuation.definition.end.bracket.round.go
+#                                               ^ source.go
+#                                                ^ source.go punctuation.definition.end.bracket.curly.go
+#                                                 ^ source.go punctuation.other.comma.go
+#                                                  ^ source.go
+#                                                   ^ source.go variable.parameter.go
+#                                                    ^ source.go
+#                                                     ^^^ source.go keyword.map.go
+#                                                        ^ source.go punctuation.definition.begin.bracket.square.go
+#                                                         ^^^^^^ source.go storage.type.string.go
+#                                                               ^ source.go punctuation.definition.end.bracket.square.go
+#                                                                ^ source.go punctuation.definition.begin.bracket.square.go
+#                                                                 ^ source.go punctuation.definition.end.bracket.square.go
+#                                                                  ^^^ source.go storage.type.numeric.go
+#                                                                     ^ source.go punctuation.other.comma.go
+#                                                                      ^ source.go
+#                                                                       ^ source.go variable.parameter.go
+#                                                                        ^ source.go
+#                                                                         ^^^^ source.go keyword.function.go
+#                                                                             ^ source.go punctuation.definition.begin.bracket.round.go
+#                                                                              ^ source.go punctuation.definition.end.bracket.round.go
+#                                                                               ^ source.go punctuation.definition.end.bracket.round.go
+#                                                                                ^ source.go
+#                                                                                 ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                                                                  ^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar324[K comparable, V any, S ~[]V](m map[K]V, s S) {}
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.square.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^^^^^^^^ source.go entity.name.type.comparable.go
+#                        ^ source.go punctuation.other.comma.go
+#                         ^ source.go
+#                          ^ source.go variable.parameter.go
+#                           ^ source.go
+#                            ^^^ source.go entity.name.type.any.go
+#                               ^ source.go punctuation.other.comma.go
+#                                ^ source.go
+#                                 ^ source.go variable.parameter.go
+#                                  ^ source.go
+#                                   ^ source.go keyword.operator.arithmetic.bitwise.go
+#                                    ^ source.go punctuation.definition.begin.bracket.square.go
+#                                     ^ source.go punctuation.definition.end.bracket.square.go
+#                                      ^ source.go entity.name.type.go
+#                                       ^ source.go punctuation.definition.end.bracket.square.go
+#                                        ^ source.go punctuation.definition.begin.bracket.round.go
+#                                         ^ source.go variable.parameter.go
+#                                          ^ source.go
+#                                           ^^^ source.go keyword.map.go
+#                                              ^ source.go punctuation.definition.begin.bracket.square.go
+#                                               ^ source.go entity.name.type.go
+#                                                ^ source.go punctuation.definition.end.bracket.square.go
+#                                                 ^ source.go entity.name.type.go
+#                                                  ^ source.go punctuation.other.comma.go
+#                                                   ^ source.go
+#                                                    ^ source.go variable.parameter.go
+#                                                     ^ source.go
+#                                                      ^ source.go entity.name.type.go
+#                                                       ^ source.go punctuation.definition.end.bracket.round.go
+#                                                        ^ source.go
+#                                                         ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                                          ^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar325[T interface{ ~int | ~string }, U fmt.Stringer](t T, u U) {}
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.square.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^^^^^^^ source.go keyword.interface.go
+#                       ^ source.go punctuation.definition.begin.bracket.curly.go
+#                        ^ source.go
+#                         ^ source.go keyword.operator.arithmetic.bitwise.go
+#                          ^^^ source.go storage.type.numeric.go
+#                             ^ source.go
+#                              ^ source.go keyword.operator.arithmetic.bitwise.go
+#                               ^ source.go
+#                                ^ source.go keyword.operator.arithmetic.bitwise.go
+#                                 ^^^^^^ source.go storage.type.string.go
+#                                       ^ source.go
+#                                        ^ source.go punctuation.definition.end.bracket.curly.go
+#                                         ^ source.go punctuation.other.comma.go
+#                                          ^ source.go
+#                                           ^ source.go variable.parameter.go
+#                                            ^ source.go
+#                                             ^^^ source.go entity.name.type.go
+#                                                ^ source.go punctuation.other.period.go
+#                                                 ^^^^^^^^ source.go entity.name.type.go
+#                                                         ^ source.go punctuation.definition.end.bracket.square.go
+#                                                          ^ source.go punctuation.definition.begin.bracket.round.go
+#                                                           ^ source.go variable.parameter.go
+#                                                            ^ source.go
+#                                                             ^ source.go entity.name.type.go
+#                                                              ^ source.go punctuation.other.comma.go
+#                                                               ^ source.go
+#                                                                ^ source.go variable.parameter.go
+#                                                                 ^ source.go
+#                                                                  ^ source.go entity.name.type.go
+#                                                                   ^ source.go punctuation.definition.end.bracket.round.go
+#                                                                    ^ source.go
+#                                                                     ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                                                      ^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar326() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	f := func(a int) chan<- int { return nil }
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go
+#   ^^ source.go keyword.operator.assignment.go
+#     ^ source.go
+#      ^^^^ source.go keyword.function.go
+#          ^ source.go punctuation.definition.begin.bracket.round.go
+#           ^ source.go variable.parameter.go
+#            ^ source.go
+#             ^^^ source.go storage.type.numeric.go
+#                ^ source.go punctuation.definition.end.bracket.round.go
+#                 ^ source.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^^ source.go keyword.operator.channel.go
+#                        ^ source.go
+#                         ^^^ source.go storage.type.numeric.go
+#                            ^ source.go
+#                             ^ source.go punctuation.definition.begin.bracket.curly.go
+#                              ^ source.go
+#                               ^^^^^^ source.go keyword.control.go
+#                                     ^ source.go
+#                                      ^^^ source.go constant.language.null.go
+#                                         ^ source.go
+#                                          ^ source.go punctuation.definition.end.bracket.curly.go
+>	g := func(a, b string) (int, error) { return 0, nil }
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go
+#   ^^ source.go keyword.operator.assignment.go
+#     ^ source.go
+#      ^^^^ source.go keyword.function.go
+#          ^ source.go punctuation.definition.begin.bracket.round.go
+#           ^ source.go variable.parameter.go
+#            ^ source.go punctuation.other.comma.go
+#             ^ source.go
+#              ^ source.go variable.parameter.go
+#               ^ source.go
+#                ^^^^^^ source.go storage.type.string.go
+#                      ^ source.go punctuation.definition.end.bracket.round.go
+#                       ^ source.go
+#                        ^ source.go punctuation.definition.begin.bracket.round.go
+#                         ^^^ source.go storage.type.numeric.go
+#                            ^ source.go punctuation.other.comma.go
+#                             ^ source.go
+#                              ^^^^^ source.go storage.type.error.go
+#                                   ^ source.go punctuation.definition.end.bracket.round.go
+#                                    ^ source.go
+#                                     ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                      ^ source.go
+#                                       ^^^^^^ source.go keyword.control.go
+#                                             ^ source.go
+#                                              ^ source.go constant.numeric.decimal.go
+#                                               ^ source.go punctuation.other.comma.go
+#                                                ^ source.go
+#                                                 ^^^ source.go constant.language.null.go
+#                                                    ^ source.go
+#                                                     ^ source.go punctuation.definition.end.bracket.curly.go
+>	_, _ = f, g
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go
+#      ^ source.go keyword.operator.assignment.go
+#       ^ source.go
+#        ^ source.go variable.other.go
+#         ^ source.go punctuation.other.comma.go
+#          ^ source.go
+#           ^ source.go variable.other.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar327(x any) {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^ source.go entity.name.type.any.go
+#                 ^ source.go punctuation.definition.end.bracket.round.go
+#                  ^ source.go
+#                   ^ source.go punctuation.definition.begin.bracket.curly.go
+>	type Baz struct{}
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^ source.go entity.name.type.go
+#         ^ source.go
+#          ^^^^^^ source.go keyword.struct.go
+#                ^ source.go punctuation.definition.begin.bracket.curly.go
+#                 ^ source.go punctuation.definition.end.bracket.curly.go
+>	switch x.(type) {
+#^ source.go
+# ^^^^^^ source.go keyword.control.go
+#       ^ source.go
+#        ^ source.go variable.other.go
+#         ^ source.go punctuation.other.period.go
+#          ^ source.go punctuation.definition.begin.bracket.round.go
+#           ^^^^ source.go keyword.type.go
+#               ^ source.go punctuation.definition.end.bracket.round.go
+#                ^ source.go
+#                 ^ source.go punctuation.definition.begin.bracket.curly.go
+>	}
+#^ source.go
+# ^ source.go punctuation.definition.end.bracket.curly.go
+>	_, _ = x.(chan<- int)
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go
+#      ^ source.go keyword.operator.assignment.go
+#       ^ source.go
+#        ^ source.go variable.other.go
+#         ^ source.go punctuation.other.period.go
+#          ^ source.go punctuation.definition.begin.bracket.round.go
+#           ^^^^ source.go keyword.channel.go
+#               ^^ source.go keyword.operator.channel.go
+#                 ^ source.go
+#                  ^^^ source.go storage.type.numeric.go
+#                     ^ source.go punctuation.definition.end.bracket.round.go
+>	_, _ = x.(*Pair317[int, string])
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go
+#      ^ source.go keyword.operator.assignment.go
+#       ^ source.go
+#        ^ source.go variable.other.go
+#         ^ source.go punctuation.other.period.go
+#          ^ source.go punctuation.definition.begin.bracket.round.go
+#           ^ source.go keyword.operator.address.go
+#            ^^^^^^^ source.go entity.name.type.go
+#                   ^ source.go punctuation.definition.begin.bracket.square.go
+#                    ^^^ source.go storage.type.numeric.go
+#                       ^ source.go punctuation.other.comma.go
+#                        ^ source.go
+#                         ^^^^^^ source.go storage.type.string.go
+#                               ^ source.go punctuation.definition.end.bracket.square.go
+#                                ^ source.go punctuation.definition.end.bracket.round.go
+>	_, _ = x.(*Baz)
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go
+#      ^ source.go keyword.operator.assignment.go
+#       ^ source.go
+#        ^ source.go variable.other.go
+#         ^ source.go punctuation.other.period.go
+#          ^ source.go punctuation.definition.begin.bracket.round.go
+#           ^ source.go keyword.operator.address.go
+#            ^^^ source.go entity.name.type.go
+#               ^ source.go punctuation.definition.end.bracket.round.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar328() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	type Baz struct{}
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^ source.go entity.name.type.go
+#         ^ source.go
+#          ^^^^^^ source.go keyword.struct.go
+#                ^ source.go punctuation.definition.begin.bracket.curly.go
+#                 ^ source.go punctuation.definition.end.bracket.curly.go
+>	type One struct{ Baz }
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^ source.go entity.name.type.go
+#         ^ source.go
+#          ^^^^^^ source.go keyword.struct.go
+#                ^ source.go punctuation.definition.begin.bracket.curly.go
+#                 ^ source.go
+#                  ^^^ source.go entity.name.type.go
+#                     ^ source.go
+#                      ^ source.go punctuation.definition.end.bracket.curly.go
+>	type Two struct{ A, B chan<- int }
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^ source.go entity.name.type.go
+#         ^ source.go
+#          ^^^^^^ source.go keyword.struct.go
+#                ^ source.go punctuation.definition.begin.bracket.curly.go
+#                 ^ source.go
+#                  ^ source.go variable.other.property.go
+#                   ^ source.go punctuation.other.comma.go
+#                    ^ source.go
+#                     ^ source.go variable.other.property.go
+#                      ^ source.go
+#                       ^^^^ source.go keyword.channel.go
+#                           ^^ source.go keyword.operator.channel.go
+#                             ^ source.go
+#                              ^^^ source.go storage.type.numeric.go
+#                                 ^ source.go
+#                                  ^ source.go punctuation.definition.end.bracket.curly.go
+>	type Three struct { A int; B *Baz}
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^^^ source.go entity.name.type.go
+#           ^ source.go
+#            ^^^^^^ source.go keyword.struct.go
+#                  ^ source.go
+#                   ^ source.go punctuation.definition.begin.bracket.curly.go
+#                    ^ source.go
+#                     ^ source.go variable.other.property.go
+#                      ^ source.go
+#                       ^^^ source.go storage.type.numeric.go
+#                          ^ source.go punctuation.terminator.go
+#                           ^ source.go
+#                            ^ source.go variable.other.property.go
+#                             ^ source.go
+#                              ^ source.go keyword.operator.address.go
+#                               ^^^ source.go entity.name.type.go
+#                                  ^ source.go punctuation.definition.end.bracket.curly.go
+>	type Four struct {
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^^ source.go entity.name.type.go
+#          ^ source.go
+#           ^^^^^^ source.go keyword.struct.go
+#                 ^ source.go
+#                  ^ source.go punctuation.definition.begin.bracket.curly.go
+>		Baz
+#^^ source.go
+#  ^^^ source.go entity.name.type.go
+>		C, D <-chan string // comment
+#^^ source.go
+#  ^ source.go variable.other.property.go
+#   ^ source.go punctuation.other.comma.go
+#    ^ source.go
+#     ^ source.go variable.other.property.go
+#      ^ source.go
+#       ^^ source.go keyword.operator.channel.go
+#         ^^^^ source.go keyword.channel.go
+#             ^ source.go
+#              ^^^^^^ source.go storage.type.string.go
+#                    ^ source.go
+#                     ^^ source.go comment.line.double-slash.go punctuation.definition.comment.go
+#                       ^^^^^^^^ source.go comment.line.double-slash.go
+>	}
+#^ source.go
+# ^ source.go punctuation.definition.end.bracket.curly.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar329() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	type Four struct {
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^^^^ source.go entity.name.type.go
+#          ^ source.go
+#           ^^^^^^ source.go keyword.struct.go
+#                 ^ source.go
+#                  ^ source.go punctuation.definition.begin.bracket.curly.go
+>		A struct {
+#^^ source.go
+#  ^ source.go variable.other.property.go
+#   ^ source.go
+#    ^^^^^^ source.go keyword.struct.go
+#          ^ source.go
+#           ^ source.go punctuation.definition.begin.bracket.curly.go
+>			x int
+#^^^ source.go
+#   ^ source.go variable.other.property.go
+#    ^ source.go
+#     ^^^ source.go storage.type.numeric.go
+>		}
+#^^ source.go
+#  ^ source.go punctuation.definition.end.bracket.curly.go
+>		B, C interface {
+#^^ source.go
+#  ^ source.go variable.other.property.go
+#   ^ source.go punctuation.other.comma.go
+#    ^ source.go
+#     ^ source.go variable.other.property.go
+#      ^ source.go
+#       ^^^^^^^^^ source.go keyword.interface.go
+#                ^ source.go
+#                 ^ source.go punctuation.definition.begin.bracket.curly.go
+>			M()
+#^^^ source.go
+#   ^ source.go entity.name.function.support.go
+#    ^ source.go punctuation.definition.begin.bracket.round.go
+#     ^ source.go punctuation.definition.end.bracket.round.go
+>		}
+#^^ source.go
+#  ^ source.go punctuation.definition.end.bracket.curly.go
+>		D func(
+#^^ source.go
+#  ^ source.go variable.other.property.go
+#   ^ source.go
+#    ^^^^ source.go keyword.function.go
+#        ^ source.go punctuation.definition.begin.bracket.round.go
+>			x int,
+#^^^ source.go
+#   ^ source.go variable.parameter.go
+#    ^ source.go
+#     ^^^ source.go storage.type.numeric.go
+#        ^ source.go punctuation.other.comma.go
+>		) int
+#^^ source.go
+#  ^ source.go punctuation.definition.end.bracket.round.go
+#   ^ source.go
+#    ^^^ source.go storage.type.numeric.go
+>		E chan<- struct {
+#^^ source.go
+#  ^ source.go variable.other.property.go
+#   ^ source.go
+#    ^^^^ source.go keyword.channel.go
+#        ^^ source.go keyword.operator.channel.go
+#          ^ source.go
+#           ^^^^^^ source.go keyword.struct.go
+#                 ^ source.go
+#                  ^ source.go punctuation.definition.begin.bracket.curly.go
+>			y int
+#^^^ source.go
+#   ^ source.go variable.other.property.go
+#    ^ source.go
+#     ^^^ source.go storage.type.numeric.go
+>		}
+#^^ source.go
+#  ^ source.go punctuation.definition.end.bracket.curly.go
+>	}
+#^ source.go
+# ^ source.go punctuation.definition.end.bracket.curly.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>type Bar330[T any] chan<- T
+#^^^^ source.go keyword.type.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.type.go
+#           ^ source.go punctuation.definition.begin.bracket.square.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^ source.go entity.name.type.any.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^ source.go
+#                   ^^^^ source.go keyword.channel.go
+#                       ^^ source.go keyword.operator.channel.go
+#                         ^ source.go
+#                          ^ source.go entity.name.type.go
+>
+>type Bar331[K comparable, V any] map[K]V
+#^^^^ source.go keyword.type.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.type.go
+#           ^ source.go punctuation.definition.begin.bracket.square.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^^^^^^^^ source.go entity.name.type.comparable.go
+#                        ^ source.go punctuation.other.comma.go
+#                         ^ source.go
+#                          ^ source.go variable.parameter.go
+#                           ^ source.go
+#                            ^^^ source.go entity.name.type.any.go
+#                               ^ source.go punctuation.definition.end.bracket.square.go
+#                                ^ source.go
+#                                 ^^^ source.go keyword.map.go
+#                                    ^ source.go punctuation.definition.begin.bracket.square.go
+#                                     ^ source.go entity.name.type.go
+#                                      ^ source.go punctuation.definition.end.bracket.square.go
+#                                       ^ source.go entity.name.type.go
+>
+>type Bar332[T any] struct{ V T }
+#^^^^ source.go keyword.type.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.type.go
+#           ^ source.go punctuation.definition.begin.bracket.square.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^ source.go entity.name.type.any.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^ source.go
+#                   ^^^^^^ source.go keyword.struct.go
+#                         ^ source.go punctuation.definition.begin.bracket.curly.go
+#                          ^ source.go
+#                           ^ source.go variable.other.property.go
+#                            ^ source.go
+#                             ^ source.go entity.name.type.go
+#                              ^ source.go
+#                               ^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar334() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	_ = make([]chan<- []chan<- context.Context, 1)
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go
+#   ^ source.go keyword.operator.assignment.go
+#    ^ source.go
+#     ^^^^ source.go entity.name.function.support.builtin.go
+#         ^ source.go punctuation.definition.begin.bracket.round.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^ source.go punctuation.definition.end.bracket.square.go
+#            ^^^^ source.go keyword.channel.go
+#                ^^ source.go keyword.operator.channel.go
+#                  ^ source.go
+#                   ^ source.go punctuation.definition.begin.bracket.square.go
+#                    ^ source.go punctuation.definition.end.bracket.square.go
+#                     ^^^^ source.go keyword.channel.go
+#                         ^^ source.go keyword.operator.channel.go
+#                           ^ source.go
+#                            ^^^^^^^ source.go entity.name.type.go
+#                                   ^ source.go punctuation.other.period.go
+#                                    ^^^^^^^ source.go entity.name.type.go
+#                                           ^ source.go punctuation.other.comma.go
+#                                            ^ source.go
+#                                             ^ source.go constant.numeric.decimal.go
+#                                              ^ source.go punctuation.definition.end.bracket.round.go
+>	_ = make(chan<- *<-chan context.Context)
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go
+#   ^ source.go keyword.operator.assignment.go
+#    ^ source.go
+#     ^^^^ source.go entity.name.function.support.builtin.go
+#         ^ source.go punctuation.definition.begin.bracket.round.go
+#          ^^^^ source.go keyword.channel.go
+#              ^^ source.go keyword.operator.channel.go
+#                ^ source.go
+#                 ^ source.go keyword.operator.address.go
+#                  ^^ source.go keyword.operator.channel.go
+#                    ^^^^ source.go keyword.channel.go
+#                        ^ source.go
+#                         ^^^^^^^ source.go entity.name.type.go
+#                                ^ source.go punctuation.other.period.go
+#                                 ^^^^^^^ source.go entity.name.type.go
+#                                        ^ source.go punctuation.definition.end.bracket.round.go
+>
+>	var a []chan<- []chan<- int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^ source.go punctuation.definition.begin.bracket.square.go
+#        ^ source.go punctuation.definition.end.bracket.square.go
+#         ^^^^ source.go keyword.channel.go
+#             ^^ source.go keyword.operator.channel.go
+#               ^ source.go
+#                ^ source.go punctuation.definition.begin.bracket.square.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^^ source.go keyword.operator.channel.go
+#                        ^ source.go
+#                         ^^^ source.go storage.type.numeric.go
+>	var b []<-chan []<-chan int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^ source.go punctuation.definition.begin.bracket.square.go
+#        ^ source.go punctuation.definition.end.bracket.square.go
+#         ^^ source.go keyword.operator.channel.go
+#           ^^^^ source.go keyword.channel.go
+#               ^ source.go
+#                ^ source.go punctuation.definition.begin.bracket.square.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^ source.go keyword.operator.channel.go
+#                    ^^^^ source.go keyword.channel.go
+#                        ^ source.go
+#                         ^^^ source.go storage.type.numeric.go
+>	_, _ = a, b
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go
+#      ^ source.go keyword.operator.assignment.go
+#       ^ source.go
+#        ^ source.go variable.other.go
+#         ^ source.go punctuation.other.comma.go
+#          ^ source.go
+#           ^ source.go variable.other.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar335() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	var a chan<- int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^^ source.go keyword.channel.go
+#           ^^ source.go keyword.operator.channel.go
+#             ^ source.go
+#              ^^^ source.go storage.type.numeric.go
+>	var b, c <-chan string
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go punctuation.other.comma.go
+#       ^ source.go
+#        ^ source.go variable.other.assignment.go
+#         ^ source.go
+#          ^^ source.go keyword.operator.channel.go
+#            ^^^^ source.go keyword.channel.go
+#                ^ source.go
+#                 ^^^^^^ source.go storage.type.string.go
+>	var d []chan<- <-chan int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^ source.go punctuation.definition.begin.bracket.square.go
+#        ^ source.go punctuation.definition.end.bracket.square.go
+#         ^^^^ source.go keyword.channel.go
+#             ^^ source.go keyword.operator.channel.go
+#               ^ source.go
+#                ^^ source.go keyword.operator.channel.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^ source.go
+#                       ^^^ source.go storage.type.numeric.go
+>	var e *Pair317[int, string]
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^ source.go keyword.operator.address.go
+#        ^^^^^^^ source.go entity.name.type.go
+#               ^ source.go punctuation.definition.begin.bracket.square.go
+#                ^^^ source.go storage.type.numeric.go
+#                   ^ source.go punctuation.other.comma.go
+#                    ^ source.go
+#                     ^^^^^^ source.go storage.type.string.go
+#                           ^ source.go punctuation.definition.end.bracket.square.go
+>	var f []chan<- []chan<- int
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^ source.go punctuation.definition.begin.bracket.square.go
+#        ^ source.go punctuation.definition.end.bracket.square.go
+#         ^^^^ source.go keyword.channel.go
+#             ^^ source.go keyword.operator.channel.go
+#               ^ source.go
+#                ^ source.go punctuation.definition.begin.bracket.square.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^^ source.go keyword.operator.channel.go
+#                        ^ source.go
+#                         ^^^ source.go storage.type.numeric.go
+>	_, _, _, _, _, _ = a, b, c, d, e, f
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go punctuation.other.comma.go
+#      ^ source.go
+#       ^ source.go variable.other.assignment.go
+#        ^ source.go punctuation.other.comma.go
+#         ^ source.go
+#          ^ source.go variable.other.assignment.go
+#           ^ source.go punctuation.other.comma.go
+#            ^ source.go
+#             ^ source.go variable.other.assignment.go
+#              ^ source.go punctuation.other.comma.go
+#               ^ source.go
+#                ^ source.go variable.other.assignment.go
+#                 ^ source.go
+#                  ^ source.go keyword.operator.assignment.go
+#                   ^ source.go
+#                    ^ source.go variable.other.go
+#                     ^ source.go punctuation.other.comma.go
+#                      ^ source.go
+#                       ^ source.go variable.other.go
+#                        ^ source.go punctuation.other.comma.go
+#                         ^ source.go
+#                          ^ source.go variable.other.go
+#                           ^ source.go punctuation.other.comma.go
+#                            ^ source.go
+#                             ^ source.go variable.other.go
+#                              ^ source.go punctuation.other.comma.go
+#                               ^ source.go
+#                                ^ source.go variable.other.go
+#                                 ^ source.go punctuation.other.comma.go
+#                                  ^ source.go
+#                                   ^ source.go variable.other.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar336() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	var (
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go punctuation.definition.begin.bracket.round.go
+>		a    chan<- int
+#^^ source.go
+#  ^ source.go variable.other.assignment.go
+#   ^^^^ source.go
+#       ^^^^ source.go keyword.channel.go
+#           ^^ source.go keyword.operator.channel.go
+#             ^ source.go
+#              ^^^ source.go storage.type.numeric.go
+>		b, c <-chan string
+#^^ source.go
+#  ^ source.go variable.other.assignment.go
+#   ^ source.go punctuation.other.comma.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^ source.go keyword.operator.channel.go
+#         ^^^^ source.go keyword.channel.go
+#             ^ source.go
+#              ^^^^^^ source.go storage.type.string.go
+>		d    []chan<- <-chan int
+#^^ source.go
+#  ^ source.go variable.other.assignment.go
+#   ^^^^ source.go
+#       ^ source.go punctuation.definition.begin.bracket.square.go
+#        ^ source.go punctuation.definition.end.bracket.square.go
+#         ^^^^ source.go keyword.channel.go
+#             ^^ source.go keyword.operator.channel.go
+#               ^ source.go
+#                ^^ source.go keyword.operator.channel.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^ source.go
+#                       ^^^ source.go storage.type.numeric.go
+>		e    *Pair317[int, string]
+#^^ source.go
+#  ^ source.go variable.other.assignment.go
+#   ^^^^ source.go
+#       ^ source.go keyword.operator.address.go
+#        ^^^^^^^ source.go entity.name.type.go
+#               ^ source.go punctuation.definition.begin.bracket.square.go
+#                ^^^ source.go storage.type.numeric.go
+#                   ^ source.go punctuation.other.comma.go
+#                    ^ source.go
+#                     ^^^^^^ source.go storage.type.string.go
+#                           ^ source.go punctuation.definition.end.bracket.square.go
+>		f    []chan<- []chan<- context.Context
+#^^ source.go
+#  ^ source.go variable.other.assignment.go
+#   ^^^^ source.go
+#       ^ source.go punctuation.definition.begin.bracket.square.go
+#        ^ source.go punctuation.definition.end.bracket.square.go
+#         ^^^^ source.go keyword.channel.go
+#             ^^ source.go keyword.operator.channel.go
+#               ^ source.go
+#                ^ source.go punctuation.definition.begin.bracket.square.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^^^^ source.go keyword.channel.go
+#                      ^^ source.go keyword.operator.channel.go
+#                        ^ source.go
+#                         ^^^^^^^ source.go entity.name.type.go
+#                                ^ source.go punctuation.other.period.go
+#                                 ^^^^^^^ source.go entity.name.type.go
+>	)
+#^ source.go
+# ^ source.go punctuation.definition.end.bracket.round.go
+>	_, _, _, _, _, _ = a, b, c, d, e, f
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go punctuation.other.comma.go
+#      ^ source.go
+#       ^ source.go variable.other.assignment.go
+#        ^ source.go punctuation.other.comma.go
+#         ^ source.go
+#          ^ source.go variable.other.assignment.go
+#           ^ source.go punctuation.other.comma.go
+#            ^ source.go
+#             ^ source.go variable.other.assignment.go
+#              ^ source.go punctuation.other.comma.go
+#               ^ source.go
+#                ^ source.go variable.other.assignment.go
+#                 ^ source.go
+#                  ^ source.go keyword.operator.assignment.go
+#                   ^ source.go
+#                    ^ source.go variable.other.go
+#                     ^ source.go punctuation.other.comma.go
+#                      ^ source.go
+#                       ^ source.go variable.other.go
+#                        ^ source.go punctuation.other.comma.go
+#                         ^ source.go
+#                          ^ source.go variable.other.go
+#                           ^ source.go punctuation.other.comma.go
+#                            ^ source.go
+#                             ^ source.go variable.other.go
+#                              ^ source.go punctuation.other.comma.go
+#                               ^ source.go
+#                                ^ source.go variable.other.go
+#                                 ^ source.go punctuation.other.comma.go
+#                                  ^ source.go
+#                                   ^ source.go variable.other.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar337() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	const a int = 1
+#^ source.go
+# ^^^^^ source.go keyword.const.go
+#      ^ source.go
+#       ^ source.go variable.other.constant.go
+#        ^ source.go
+#         ^^^ source.go storage.type.numeric.go
+#            ^ source.go
+#             ^ source.go keyword.operator.assignment.go
+#              ^ source.go
+#               ^ source.go constant.numeric.decimal.go
+>	const b, c = 2, 3
+#^ source.go
+# ^^^^^ source.go keyword.const.go
+#      ^ source.go
+#       ^ source.go variable.other.constant.go
+#        ^ source.go punctuation.other.comma.go
+#         ^ source.go
+#          ^ source.go variable.other.constant.go
+#           ^ source.go
+#            ^ source.go keyword.operator.assignment.go
+#             ^ source.go
+#              ^ source.go constant.numeric.decimal.go
+#               ^ source.go punctuation.other.comma.go
+#                ^ source.go
+#                 ^ source.go constant.numeric.decimal.go
+>	const d, e string = "x", "y"
+#^ source.go
+# ^^^^^ source.go keyword.const.go
+#      ^ source.go
+#       ^ source.go variable.other.constant.go
+#        ^ source.go punctuation.other.comma.go
+#         ^ source.go
+#          ^ source.go variable.other.constant.go
+#           ^ source.go
+#            ^^^^^^ source.go storage.type.string.go
+#                  ^ source.go
+#                   ^ source.go keyword.operator.assignment.go
+#                    ^ source.go
+#                     ^ source.go string.quoted.double.go punctuation.definition.string.begin.go
+#                      ^ source.go string.quoted.double.go
+#                       ^ source.go string.quoted.double.go punctuation.definition.string.end.go
+#                        ^ source.go punctuation.other.comma.go
+#                         ^ source.go
+#                          ^ source.go string.quoted.double.go punctuation.definition.string.begin.go
+#                           ^ source.go string.quoted.double.go
+#                            ^ source.go string.quoted.double.go punctuation.definition.string.end.go
+>	const f = iota
+#^ source.go
+# ^^^^^ source.go keyword.const.go
+#      ^ source.go
+#       ^ source.go variable.other.constant.go
+#        ^ source.go
+#         ^ source.go keyword.operator.assignment.go
+#          ^ source.go
+#           ^^^^ source.go constant.language.iota.go
+>	const g, h float64 = 1.5, 2.5
+#^ source.go
+# ^^^^^ source.go keyword.const.go
+#      ^ source.go
+#       ^ source.go variable.other.constant.go
+#        ^ source.go punctuation.other.comma.go
+#         ^ source.go
+#          ^ source.go variable.other.constant.go
+#           ^ source.go
+#            ^^^^^^^ source.go storage.type.numeric.go
+#                   ^ source.go
+#                    ^ source.go keyword.operator.assignment.go
+#                     ^ source.go
+#                      ^ source.go constant.numeric.decimal.go
+#                       ^ source.go constant.numeric.decimal.point.go
+#                        ^ source.go constant.numeric.decimal.go
+#                         ^ source.go punctuation.other.comma.go
+#                          ^ source.go
+#                           ^ source.go constant.numeric.decimal.go
+#                            ^ source.go constant.numeric.decimal.point.go
+#                             ^ source.go constant.numeric.decimal.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar338() {
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go
+#              ^ source.go punctuation.definition.begin.bracket.curly.go
+>	const (
+#^ source.go
+# ^^^^^ source.go keyword.const.go
+#      ^ source.go
+#       ^ source.go punctuation.definition.begin.bracket.round.go
+>		a    int = 1
+#^^ source.go
+#  ^ source.go variable.other.constant.go
+#   ^^^^ source.go
+#       ^^^ source.go storage.type.numeric.go
+#          ^ source.go
+#           ^ source.go keyword.operator.assignment.go
+#            ^ source.go
+#             ^ source.go constant.numeric.decimal.go
+>		b, c     = 2, 3
+#^^ source.go
+#  ^ source.go variable.other.constant.go
+#   ^ source.go punctuation.other.comma.go
+#    ^ source.go
+#     ^ source.go variable.other.constant.go
+#      ^^^^^ source.go
+#           ^ source.go keyword.operator.assignment.go
+#            ^ source.go
+#             ^ source.go constant.numeric.decimal.go
+#              ^ source.go punctuation.other.comma.go
+#               ^ source.go
+#                ^ source.go constant.numeric.decimal.go
+>		d, e string = "x", "y"
+#^^ source.go
+#  ^ source.go variable.other.constant.go
+#   ^ source.go punctuation.other.comma.go
+#    ^ source.go
+#     ^ source.go variable.other.constant.go
+#      ^ source.go
+#       ^^^^^^ source.go storage.type.string.go
+#             ^ source.go
+#              ^ source.go keyword.operator.assignment.go
+#               ^ source.go
+#                ^ source.go string.quoted.double.go punctuation.definition.string.begin.go
+#                 ^ source.go string.quoted.double.go
+#                  ^ source.go string.quoted.double.go punctuation.definition.string.end.go
+#                   ^ source.go punctuation.other.comma.go
+#                    ^ source.go
+#                     ^ source.go string.quoted.double.go punctuation.definition.string.begin.go
+#                      ^ source.go string.quoted.double.go
+#                       ^ source.go string.quoted.double.go punctuation.definition.string.end.go
+>		f    = iota
+#^^ source.go
+#  ^ source.go variable.other.constant.go
+#   ^^^^ source.go
+#       ^ source.go keyword.operator.assignment.go
+#        ^ source.go
+#         ^^^^ source.go constant.language.iota.go
+>		g, h float64 = 1.5, 2.5
+#^^ source.go
+#  ^ source.go variable.other.constant.go
+#   ^ source.go punctuation.other.comma.go
+#    ^ source.go
+#     ^ source.go variable.other.constant.go
+#      ^ source.go
+#       ^^^^^^^ source.go storage.type.numeric.go
+#              ^ source.go
+#               ^ source.go keyword.operator.assignment.go
+#                ^ source.go
+#                 ^ source.go constant.numeric.decimal.go
+#                  ^ source.go constant.numeric.decimal.point.go
+#                   ^ source.go constant.numeric.decimal.go
+#                    ^ source.go punctuation.other.comma.go
+#                     ^ source.go
+#                      ^ source.go constant.numeric.decimal.go
+#                       ^ source.go constant.numeric.decimal.point.go
+#                        ^ source.go constant.numeric.decimal.go
+>	)
+#^ source.go
+# ^ source.go punctuation.definition.end.bracket.round.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar339(){
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go punctuation.definition.end.bracket.round.go
+#             ^ source.go punctuation.definition.begin.bracket.curly.go
+>	type T[v any] any
+#^ source.go
+# ^^^^ source.go keyword.type.go
+#     ^ source.go
+#      ^ source.go entity.name.type.go
+#       ^ source.go punctuation.definition.begin.bracket.square.go
+#        ^ source.go variable.parameter.go
+#         ^ source.go
+#          ^^^ source.go entity.name.type.any.go
+#             ^ source.go punctuation.definition.end.bracket.square.go
+#              ^ source.go
+#               ^^^ source.go entity.name.type.any.go
+>	var a map[string]T[int /* ] */]
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^ source.go entity.name.type.go
+#                   ^ source.go punctuation.definition.begin.bracket.square.go
+#                    ^^^ source.go storage.type.numeric.go
+#                       ^ source.go
+#                        ^^ source.go comment.block.go punctuation.definition.comment.go
+#                          ^^^ source.go comment.block.go
+#                             ^^ source.go comment.block.go punctuation.definition.comment.go
+#                               ^ source.go punctuation.definition.end.bracket.square.go
+>	var b map[string]T[struct{ a, b, c, d context.Context }]
+#^ source.go
+# ^^^ source.go keyword.var.go
+#    ^ source.go
+#     ^ source.go variable.other.assignment.go
+#      ^ source.go
+#       ^^^ source.go keyword.map.go
+#          ^ source.go punctuation.definition.begin.bracket.square.go
+#           ^^^^^^ source.go storage.type.string.go
+#                 ^ source.go punctuation.definition.end.bracket.square.go
+#                  ^ source.go entity.name.type.go
+#                   ^ source.go punctuation.definition.begin.bracket.square.go
+#                    ^^^^^^ source.go keyword.struct.go
+#                          ^ source.go punctuation.definition.begin.bracket.curly.go
+#                           ^ source.go
+#                            ^ source.go variable.other.property.go
+#                             ^ source.go punctuation.other.comma.go
+#                              ^ source.go
+#                               ^ source.go variable.other.property.go
+#                                ^ source.go punctuation.other.comma.go
+#                                 ^ source.go
+#                                  ^ source.go variable.other.property.go
+#                                   ^ source.go punctuation.other.comma.go
+#                                    ^ source.go
+#                                     ^ source.go variable.other.property.go
+#                                      ^ source.go
+#                                       ^^^^^^^ source.go entity.name.type.go
+#                                              ^ source.go punctuation.other.period.go
+#                                               ^^^^^^^ source.go entity.name.type.go
+#                                                      ^ source.go
+#                                                       ^ source.go punctuation.definition.end.bracket.curly.go
+#                                                        ^ source.go punctuation.definition.end.bracket.square.go
+>	_, _ = a, b
+#^ source.go
+# ^ source.go variable.other.assignment.go
+#  ^ source.go punctuation.other.comma.go
+#   ^ source.go
+#    ^ source.go variable.other.assignment.go
+#     ^ source.go
+#      ^ source.go keyword.operator.assignment.go
+#       ^ source.go
+#        ^ source.go variable.other.go
+#         ^ source.go punctuation.other.comma.go
+#          ^ source.go
+#           ^ source.go variable.other.go
+>}
+#^ source.go punctuation.definition.end.bracket.curly.go
+>
+>func Bar340(a func() *func() int) {}
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^^ source.go keyword.function.go
+#                  ^ source.go punctuation.definition.begin.bracket.round.go
+#                   ^ source.go punctuation.definition.end.bracket.round.go
+#                    ^ source.go
+#                     ^ source.go keyword.operator.address.go
+#                      ^^^^ source.go keyword.function.go
+#                          ^ source.go punctuation.definition.begin.bracket.round.go
+#                           ^ source.go punctuation.definition.end.bracket.round.go
+#                            ^ source.go
+#                             ^^^ source.go storage.type.numeric.go
+#                                ^ source.go punctuation.definition.end.bracket.round.go
+#                                 ^ source.go
+#                                  ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                   ^ source.go punctuation.definition.end.bracket.curly.go
+>func Bar341(b func() []func() string) {}
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^^ source.go keyword.function.go
+#                  ^ source.go punctuation.definition.begin.bracket.round.go
+#                   ^ source.go punctuation.definition.end.bracket.round.go
+#                    ^ source.go
+#                     ^ source.go punctuation.definition.begin.bracket.square.go
+#                      ^ source.go punctuation.definition.end.bracket.square.go
+#                       ^^^^ source.go keyword.function.go
+#                           ^ source.go punctuation.definition.begin.bracket.round.go
+#                            ^ source.go punctuation.definition.end.bracket.round.go
+#                             ^ source.go
+#                              ^^^^^^ source.go storage.type.string.go
+#                                    ^ source.go punctuation.definition.end.bracket.round.go
+#                                     ^ source.go
+#                                      ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                       ^ source.go punctuation.definition.end.bracket.curly.go
+>func Bar342(c func() [2]func() int) {}
+#^^^^ source.go keyword.function.go
+#    ^ source.go
+#     ^^^^^^ source.go entity.name.function.go
+#           ^ source.go punctuation.definition.begin.bracket.round.go
+#            ^ source.go variable.parameter.go
+#             ^ source.go
+#              ^^^^ source.go keyword.function.go
+#                  ^ source.go punctuation.definition.begin.bracket.round.go
+#                   ^ source.go punctuation.definition.end.bracket.round.go
+#                    ^ source.go
+#                     ^ source.go punctuation.definition.begin.bracket.square.go
+#                      ^ source.go constant.numeric.decimal.go
+#                       ^ source.go punctuation.definition.end.bracket.square.go
+#                        ^^^^ source.go keyword.function.go
+#                            ^ source.go punctuation.definition.begin.bracket.round.go
+#                             ^ source.go punctuation.definition.end.bracket.round.go
+#                              ^ source.go
+#                               ^^^ source.go storage.type.numeric.go
+#                                  ^ source.go punctuation.definition.end.bracket.round.go
+#                                   ^ source.go
+#                                    ^ source.go punctuation.definition.begin.bracket.curly.go
+#                                     ^ source.go punctuation.definition.end.bracket.curly.go
