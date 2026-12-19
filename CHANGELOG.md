@@ -2,6 +2,10 @@
 
 All notable changes to the "go-syntax" extension will be documented in this file.
 
+## [0.8.9]
+
+- Fixes catastrophic backtracking in chan and generic patterns ([#27](https://github.com/worlpaker/go-syntax/pull/27))
+
 ## [0.8.8]
 
 - Fixes catastrophic backtracking in one-line struct rule when "{" has no closing "}" ([#25](https://github.com/worlpaker/go-syntax/pull/25))
