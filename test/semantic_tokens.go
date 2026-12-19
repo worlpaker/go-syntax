@@ -4998,3 +4998,151 @@ type CommentedFields struct {
 	// set is a map[string]struct{} keyed by name
 	set map[string]struct{}
 }
+
+// v0.8.9
+func Bar317() {
+	type Foo[K comparable, V any] struct{}
+	type Baz struct{}
+	var a map[string]chan<- Foo[int, string]
+	var b map[string]*Baz
+	var c map[string]chan<- *chan int
+	var d map[string]chan<- []chan int
+	var e map[string]chan<- []*chan int
+	var f map[string]<-chan int
+	var g map[string]*<-chan int
+
+	_, _, _, _, _, _, _ = a, b, c, d, e, f, g
+}
+
+type Box317[T any] struct{ v T }
+
+func (b *Box317[T]) Get317(a, c int) chan<- T { return nil }
+
+func Multi317(
+	a int,
+	b string,
+) <-chan int {
+	return nil
+}
+
+func Bar318(foo string) FooX
+func Bar319(foo string) <-chan FooX
+func Bar320(foo string) chan<- FooX      // comment
+func Bar321(foo string) *context.Context /* comment */
+
+type Pair317[K comparable, V any] struct{}
+
+func Bar322(a, b int, c <-chan string, d func(x int) chan<- int, e *Pair317[int, string]) {}
+
+func Bar323(s struct{ x int }, i interface{ M() }, m map[string][]int, f func()) {}
+
+func Bar324[K comparable, V any, S ~[]V](m map[K]V, s S) {}
+
+func Bar325[T interface{ ~int | ~string }, U fmt.Stringer](t T, u U) {}
+
+func Bar326() {
+	f := func(a int) chan<- int { return nil }
+	g := func(a, b string) (int, error) { return 0, nil }
+	_, _ = f, g
+}
+
+func Bar327(x any) {
+	type Baz struct{}
+	switch x.(type) {
+	}
+	_, _ = x.(chan<- int)
+	_, _ = x.(*Pair317[int, string])
+	_, _ = x.(*Baz)
+}
+
+func Bar328() {
+	type Baz struct{}
+	type One struct{ Baz }
+	type Two struct{ A, B chan<- int }
+	type Three struct { A int; B *Baz}
+	type Four struct {
+		Baz
+		C, D <-chan string // comment
+	}
+}
+
+func Bar329() {
+	type Four struct {
+		A struct {
+			x int
+		}
+		B, C interface {
+			M()
+		}
+		D func(
+			x int,
+		) int
+		E chan<- struct {
+			y int
+		}
+	}
+}
+
+type Bar330[T any] chan<- T
+
+type Bar331[K comparable, V any] map[K]V
+
+type Bar332[T any] struct{ V T }
+
+func Bar334() {
+	_ = make([]chan<- []chan<- context.Context, 1)
+	_ = make(chan<- *<-chan context.Context)
+
+	var a []chan<- []chan<- int
+	var b []<-chan []<-chan int
+	_, _ = a, b
+}
+
+func Bar335() {
+	var a chan<- int
+	var b, c <-chan string
+	var d []chan<- <-chan int
+	var e *Pair317[int, string]
+	var f []chan<- []chan<- int
+	_, _, _, _, _, _ = a, b, c, d, e, f
+}
+
+func Bar336() {
+	var (
+		a    chan<- int
+		b, c <-chan string
+		d    []chan<- <-chan int
+		e    *Pair317[int, string]
+		f    []chan<- []chan<- context.Context
+	)
+	_, _, _, _, _, _ = a, b, c, d, e, f
+}
+
+func Bar337() {
+	const a int = 1
+	const b, c = 2, 3
+	const d, e string = "x", "y"
+	const f = iota
+	const g, h float64 = 1.5, 2.5
+}
+
+func Bar338() {
+	const (
+		a    int = 1
+		b, c     = 2, 3
+		d, e string = "x", "y"
+		f    = iota
+		g, h float64 = 1.5, 2.5
+	)
+}
+
+func Bar339(){
+	type T[v any] any
+	var a map[string]T[int /* ] */]
+	var b map[string]T[struct{ a, b, c, d context.Context }]
+	_, _ = a, b
+}
+
+func Bar340(a func() *func() int) {}
+func Bar341(b func() []func() string) {}
+func Bar342(c func() [2]func() int) {}
