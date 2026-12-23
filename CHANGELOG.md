@@ -2,6 +2,10 @@
 
 All notable changes to the "go-syntax" extension will be documented in this file.
 
+## [0.9.0]
+
+- Updates README: [gopls' `ui.semanticTokens` setting](https://github.com/golang/vscode-go/wiki/settings#uisemantictokens) is now enabled by default
+
 ## [0.8.9]
 
 - Fixes catastrophic backtracking in chan and generic patterns ([#27](https://github.com/worlpaker/go-syntax/pull/27))
