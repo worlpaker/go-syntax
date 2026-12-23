@@ -14,7 +14,7 @@ It is compatible with various platforms, including web-based code editors like [
 
 ![dark+_theme](examples/dark+_after.png)
 
-**⚠️ Warning:** [Gopls' `ui.semanticTokens` setting](https://github.com/golang/vscode-go/wiki/settings#uisemantictokens) is disabled by default, and enabling semantic highlighting might override the tokens.
+**⚠️ Warning:** [Gopls' `ui.semanticTokens` setting](https://github.com/golang/vscode-go/wiki/settings#uisemantictokens) is enabled by default and might override these colors.
 
 ## Contributing
 
